@@ -1,0 +1,59 @@
+alert("js is added")
+// Array containing all photography services
+
+const services = [
+    {
+        name: "Wedding Photography",
+        description: "Capturing beautiful wedding memories.",
+        price: 25000,
+        image: "images/wedding.jpeg",
+        category: "Photography"
+    },
+    {
+        name: "Pre-Wedding Photoshoot",
+        description: "Beautiful photos before your special day.",
+        price: 8000,
+        image: "images/prewedding.jpeg",
+        category: "Photography"
+    },
+    {
+        name: "Birthday Photography",
+        description: "Making birthday celebrations memorable.",
+        price: 5000,
+        image: "images/birthday.jpeg",
+        category: "Photography"
+    },
+    {
+        name: "Portrait Photography",
+        description: "Creative and professional portraits.",
+        price: 2000,
+        image: "images/potrait.jpeg",
+        category: "Photography"
+    },
+    {
+        name: "Product Photography",
+        description: "Attractive photos for your products.",
+        price: 3000,
+        image: "images/product.jpeg",
+        category: "Photography"
+    },
+    {
+        name: "Cinematic Videography",
+        description: "Beautiful cinematic videos of special events.",
+        price: 12000,
+        image: "images/cinematicvideo.jpeg",
+        category: "Videography"
+    }
+];
+const serviceList = document.getElementById("service-list");
+services.forEach(function(service) {
+    serviceList.innerHTML += `
+        <article class="service-card">
+            <img src="${service.image}" alt="${service.name}">
+            <h3>${service.name}</h3>
+            <p>${service.description}</p>
+            <p class="price">₹${service.price.toLocaleString("en-IN")}</p>
+            <button type="button">Enquire Now</button>
+        </article>
+    `;
+});
