@@ -1,7 +1,7 @@
 header {
     background-color: #121212;
     color: #F5F0E8;
-    padding: 20px 40px;
+    padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -35,4 +35,139 @@ nav a:hover {
         gap: 15px;
     }
 }
+/* Brand logo and name */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.brand img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.brand h2 {
+    color: #D4AF7A;
+    font-size: 26px;
+}
+/* Home Section */
+#home {
+    background-color: #E8DCC8;
+    color: #3B3028;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
 
+/* Left Side Content */
+.hero-content {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-content h1 {
+    color: #8A6338;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Explore Services Button */
+.hero-content a {
+    display: inline-block;
+    background-color: #D4AF7A;
+    color: #3B3028;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-content a:hover {
+    background-color: #B88A44;
+}
+
+/* Right Side Image */
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 10px;
+}
+@media (max-width: 600px) {
+    #home {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+    .hero-content h1 {
+        font-size: 30px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    .hero-image img {
+        width: 100%;
+    }
+}
+/* About Us Section */
+#about {
+    background-color: #F5F0E8;
+    color: #3B3028;
+    padding: 70px 8%;
+    text-align: left;
+}
+#about h2 {
+    color: #8A6338;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+#about p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+#about h3 {
+    color: #8A6338;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+#about ul,
+#about ol {
+    padding-left: 25px;
+    line-height: 2;
+    font-size: 20px;
+}
+#about li {
+    margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+    #about {
+        padding: 45px 20px;
+    }
+
+    #about h2 {
+        font-size: 26px;
+    }
+
+    #about h3 {
+        font-size: 20px;
+    }
+    #about p,
+    #about ul,
+    #about ol {
+        font-size: 15px;
+    }
+}
