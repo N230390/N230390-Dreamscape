@@ -1,0 +1,38 @@
+header {
+    background-color: #121212;
+    color: #F5F0E8;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    color: #D4AF7A;
+    font-size: 26px;
+}
+nav {
+    display: flex;
+    gap: 25px;
+}
+nav a {
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #D4AF7A;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
