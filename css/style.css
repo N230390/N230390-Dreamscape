@@ -210,3 +210,54 @@ nav a:hover {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+#pricing {
+    background-color: #F5F0E8;
+    color: #3B3028;
+    padding: 70px 8%;
+    text-align: center;
+}
+#pricing h2 {
+    color: #8A6338;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+#pricing table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+#pricing caption {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+#pricing th,
+#pricing td {
+    border: 1px solid #D4AF7A;
+    padding: 15px;
+    text-align: center;
+}
+
+#pricing th {
+    background-color: #D4AF7A;
+    color: #3B3028;
+}
+
+#pricing td {
+    background-color: #E8DCC8;
+}
+@media (max-width: 600px) {
+    #pricing {
+        padding: 45px 20px;
+    }
+
+    #pricing h2 {
+        font-size: 26px;
+    }
+
+    #pricing th,
+    #pricing td {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+}
