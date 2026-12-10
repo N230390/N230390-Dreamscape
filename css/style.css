@@ -261,3 +261,45 @@ nav a:hover {
         font-size: 14px;
     }
 }
+/* Find Us */
+#find-us {
+    background-color: #E8DCC8;
+    color: #3B3028;
+    padding: 70px 8%;
+    text-align: center;
+}
+#find-us h2 {
+    color: #8A6338;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.location-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.location
+ {
+    flex: 1;
+}
+.location h3{
+    color: #8A6338;
+    margin-bottom: 15px;
+}
+.location iframe{
+    width: 80%;
+    border: none;
+}
+@media (max-width: 600px) {
+    #find-us {
+        padding: 45px 20px;
+    }
+
+    #find-us h2 {
+        font-size: 26px;
+    }
+
+    .location-container {
+        flex-direction: column;
+    }
+}
