@@ -83,3 +83,29 @@ else {
 // Display Current Year
 const year = document.getElementById("current-year");
 year.textContent = new Date().getFullYear();
+// Contact Form Validation
+const contactForm = document.getElementById("contact-form");
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const formMessage = document.getElementById("form-message");
+    if (name.length < 3) {
+        formMessage.textContent = "Name must contain at least 3 characters.";
+        formMessage.style.color = "red";
+    }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formMessage.textContent = "Please enter a valid email address.";
+        formMessage.style.color = "red";
+    }
+    else if (message.length < 10) {
+        formMessage.textContent = "Message must contain at least 10 characters.";
+        formMessage.style.color = "red";
+    }
+    else {
+        formMessage.textContent = "Thank you! Your message has been validated successfully.";
+        formMessage.style.color = "green";
+        contactForm.reset();
+    }
+});
