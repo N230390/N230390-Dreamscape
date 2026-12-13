@@ -486,3 +486,14 @@ nav a:hover {
     padding: 3px 8px;
     border-radius: 50%;
 }
+/* Footer Styling */
+footer {
+    background-color: #3B3028;
+    color: #F5F0E8;
+    text-align: center;
+    padding: 25px;
+    font-size: 15px;
+}
+footer p {
+    margin: 0;
+}

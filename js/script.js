@@ -80,3 +80,6 @@ else if (currentHour < 17) {
 else {
     greeting.textContent = "Good Evening! Welcome to Dreamscape Studio ";
 }
+// Display Current Year
+const year = document.getElementById("current-year");
+year.textContent = new Date().getFullYear();
