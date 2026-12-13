@@ -502,3 +502,65 @@ footer p {
     font-weight: bold;
     text-align: center;
 }
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.location iframe {
+    border: none;
+}
+#theme-toggle {
+    background-color: #D4AF7A;
+    color: #3B3028;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+#theme-toggle:hover {
+    background-color: #B88A44;
+}
+body.dark {
+    background-color: #252525;
+    color: #F5F0E8;
+}
+body.dark header,
+body.dark #about,
+body.dark #pricing,
+body.dark #contact {
+    background-color: #333333;
+    color: #F5F0E8;
+}
+
+body.dark #home,
+body.dark #services,
+body.dark #find-us {
+    background-color: #252525;
+    color: #F5F0E8;
+}
+
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark li {
+    color: #F5F0E8;
+}
+body.dark nav a {
+    color: #F5F0E8;
+}
+body.dark .service-card {
+    background-color: #333333;
+}
+body.dark #pricing td {
+    background-color: #333333;
+    color: #F5F0E8;
+}
+body.dark #contact-form input,
+body.dark #contact-form select,
+body.dark #contact-form textarea {
+    background-color: #444444;
+    color: white;
+    border-color: #D4AF7A;
+}
