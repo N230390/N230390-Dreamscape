@@ -1,4 +1,4 @@
-
+alert("Welcome to Dreamscape Studio!")
 // Array containing all photography services
 
 const services = [
@@ -108,4 +108,16 @@ contactForm.addEventListener("submit", function(event) {
         formMessage.style.color = "green";
         contactForm.reset();
     }
+});
+// External Link Confirmation
+const externalLinks = document.querySelectorAll(".external-link");
+externalLinks.forEach(function(link) {
+    link.addEventListener("click", function(event) {
+        const confirmVisit = confirm(
+            "You are about to visit an external website. Do you want to continue?"
+        );
+        if (!confirmVisit) {
+            event.preventDefault();
+        }
+    });
 });
