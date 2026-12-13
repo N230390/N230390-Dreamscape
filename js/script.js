@@ -68,3 +68,15 @@ bookButtons.forEach(function(button) {
         alert("Service added to your cart!");
     });
 });
+// Time-Based Greeting
+const greeting = document.getElementById("greeting");
+const currentHour = new Date().getHours();
+if (currentHour < 12) {
+    greeting.textContent = "Good Morning! Welcome to Dreamscape Studio ";
+}
+else if (currentHour < 17) {
+    greeting.textContent = "Good Afternoon! Welcome to Dreamscape Studio ";
+}
+else {
+    greeting.textContent = "Good Evening! Welcome to Dreamscape Studio ";
+}
