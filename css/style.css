@@ -171,6 +171,7 @@ nav a:hover {
         font-size: 15px;
     }
 }
+/* Services Section */
 #services {
     background-color: #E8DCC8;
     color: #3B3028;
@@ -181,33 +182,102 @@ nav a:hover {
 #services h2 {
     color: #8A6338;
     font-size: 32px;
-    margin-bottom: 30px;
+    margin-bottom: 12px;
 }
+
+.service-intro {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Service Grid */
 .service-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    align-items: start;
+    gap: 28px;
+    align-items: stretch;
 }
+
+/* Individual Cards */
 .service-card {
-    overflow: hidden;
-    border-radius: 10px;
+    background-color: #F5F0E8;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(59, 48, 40, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(59, 48, 40, 0.2);
+}
+
+/* Service Images */
 .service-card img {
     width: 100%;
     height: 190px;
     object-fit: contain;
-    border-radius: 10px;
+    border-radius: 8px;
 }
 
-@media (max-width: 600px) {
-    .service-container {
-        grid-template-columns: 1fr;
-    }
+/* Service Names */
+.service-card h3 {
+    color: #8A6338;
+    font-size: 20px;
+    margin: 15px 0 10px;
 }
+
+/* Description */
+.service-card p {
+    color: #3B3028;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Price */
+.service-card .price {
+    color: #8A6338;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Book Button */
+.service-card .book-btn {
+    background-color: #D4AF7A;
+    color: #3B3028;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.service-card .book-btn:hover {
+    background-color: #B88A44;
+}
+
+/* Tablet */
 @media (min-width: 601px) and (max-width: 900px) {
     .service-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Mobile */
+@media (max-width: 600px) {
+    #services {
+        padding: 45px 20px;
+    }
+
+    #services h2 {
+        font-size: 26px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
     }
 }
 #pricing {
