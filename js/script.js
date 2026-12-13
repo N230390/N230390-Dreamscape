@@ -1,4 +1,4 @@
-alert("js is added")
+
 // Array containing all photography services
 
 const services = [
@@ -53,7 +53,18 @@ services.forEach(function(service) {
             <h3>${service.name}</h3>
             <p>${service.description}</p>
             <p class="price">₹${service.price.toLocaleString("en-IN")}</p>
-            <button type="button">Enquire Now</button>
+            <button type="button" class="book-btn">Book Now</button>
         </article>
     `;
+});
+// Cart counter
+let cartCount = 0;
+const cartCountDisplay = document.getElementById("cart-count");
+const bookButtons = document.querySelectorAll(".book-btn");
+bookButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        cartCount++;
+        cartCountDisplay.textContent = cartCount;
+        alert("Service added to your cart!");
+    });
 });

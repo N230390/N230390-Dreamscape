@@ -404,3 +404,15 @@ nav a:hover {
         margin: 8px;
     }
 }
+#cart-link {
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#cart-count {
+    background-color: white;
+    color: #3B3028;
+    padding: 3px 8px;
+    border-radius: 50%;
+}
