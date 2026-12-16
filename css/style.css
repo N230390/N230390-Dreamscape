@@ -564,3 +564,26 @@ body.dark #contact-form textarea {
     color: white;
     border-color: #D4AF7A;
 }
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.about-text {
+    flex: 1;
+}
+.about-animation {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-animation {
+        width: 100%;
+    }
+}

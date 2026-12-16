@@ -9,8 +9,10 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
         <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"rel="stylesheet">
+        <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js"
+        type="module"></script>
     </head>
     <body>
         <header>
@@ -35,8 +37,11 @@
             </nav>
         </header>
         <section id="home">
-    <div class="hero-content">
-        <h1>Welcome to Dreamscape Studio</h1>
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInUp"
+            style="color: #312E81;">
+            Welcome to Dreamscape Studio
+            </h1>
         <p id="greeting">Welcome!</p>
         <p>Every Moment Deserves to Be Remembered.</p>
         <p>We capture your beautiful moments and turn them into memories that last forever.</p>
@@ -47,24 +52,42 @@
     </div>
     </section>
         <section id="about">
-            <h2>About Dreamscape studio</h2>
+    <h2>About Dreamscape Studio</h2>
+
+    <div class="about-container">
+
+        <div class="about-text">
             <p>Dreamscape Studio is a photography and videography
-        brand dedicated to capturing beautiful moments.
-        We turn special occasions into memories that last forever.</p>
-        <h3>Why Choose Us?</h3>
-         <ul>
-        <li>Creative photography ideas</li>
-        <li>Professional photo quality</li>
-        <li>Friendly and reliable service</li>
-        <li>Beautiful memories for every occasion</li>
-        </ul>
-        <ol>
-        <li>Choose your photography service.</li>
-        <li>Contact us to discuss your requirements.</li>
-        <li>Enjoy your photos and memorable moments.</li>
-        </ol>
+            brand dedicated to capturing beautiful moments.
+            We turn special occasions into memories that last forever.</p>
+
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+                <li>Creative photography ideas</li>
+                <li>Professional photo quality</li>
+                <li>Friendly and reliable service</li>
+                <li>Beautiful memories for every occasion</li>
+             </ul>
+
+                <ol>
+                <li>Choose your photography service.</li>
+                <li>Contact us to discuss your requirements.</li>
+                <li>Enjoy your photos and memorable moments.</li>
+                </ol>
+             </div>
+
+            <div class="about-animation">
+                 <dotlottie-wc
+                src="images/animation.json"
+                style="width: 300px; height: 300px;"
+                autoplay
+                loop>
+                </dotlottie-wc>
+            </div>
+            </div>
         </section>
-        <section id="services">
+         <section id="services">
         <h2>Our Photography Services</h2>
         <p class="service-intro">
         From weddings to portraits, we capture your
