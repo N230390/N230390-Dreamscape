@@ -136,3 +136,20 @@ AOS.init({
     duration: 1000,
     once: true
 });
+// Background Music On/Off Button
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+musicButton.addEventListener("click", function () {
+    if (music.paused) {
+        music.play()
+            .then(function () {
+                musicButton.textContent = "Turn Music Off";
+            })
+            .catch(function () {
+                alert("Unable to play music. Please try again.");
+            });
+    } else {
+        music.pause();
+        musicButton.textContent = "Turn Music On";
+    }
+});

@@ -587,3 +587,16 @@ body.dark #contact-form textarea {
         width: 100%;
     }
 }
+
+#musicButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    padding: 12px 20px;
+    background-color: #312E81;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
