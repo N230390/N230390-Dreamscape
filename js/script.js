@@ -53,9 +53,29 @@ services.forEach(function(service) {
             <h3>${service.name}</h3>
             <p>${service.description}</p>
             <p class="price">₹${service.price.toLocaleString("en-IN")}</p>
-            <button type="button" class="book-btn">Book Now</button>
+            <button type="button" class="book-btn" data-service="${service.name}">  Book Now</button>
         </article>
     `;
+});
+// Shoot Type Prompt
+document.getElementById("service-list").addEventListener("click", function(event) {
+    if (event.target.classList.contains("book-btn")) {
+        const shootType = event.target.dataset.service;
+        const confirmed = confirm("Would you like to continue with your booking enquiry?");
+        if (!confirmed) {
+             return;
+        }
+        const customerChoice = prompt(
+            "You selected " + shootType + " Photography!\nWhat type of photoshoot would you like?"
+        );
+        if (customerChoice !== null && customerChoice.trim() !== "") {
+            alert("Thank you! Your " + shootType +
+                  " photography enquiry is noted. You requested: " +
+                  customerChoice);
+        } else if (customerChoice !== null) {
+            alert("Please enter your photoshoot requirements.");
+        }
+    }
 });
 // Cart counter
 let cartCount = 0;

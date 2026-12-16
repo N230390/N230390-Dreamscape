@@ -38,4 +38,28 @@ Dreamscape Studio offers professional photography and videography services to ca
 | 5 | Product Photography | ₹3,000 |
 | 6 | Cinematic Videography | ₹12,000 |
 
+## 5. Multimedia Features
+
+- Background music with play and pause controls.
+- Local video showcasing photography.
+- Embedded YouTube photography video.
+- Lottie animation in the About section.
+- AOS scroll animations.
+- Animate.css animation on the hero heading.
+
+## 6. JavaScript Features
+
+- Alert popup for messages.
+- Confirm popup for booking confirmation.
+- Prompt popup to collect photoshoot requirements.
+- Dynamic service cards generated using JavaScript.
+- Background music on/off functionality.
+
+## 7. External Libraries and Resources
+
+- Font Awesome
+- Google Fonts
+- Animate.css
+- AOS
+- LottieFlow
 
