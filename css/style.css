@@ -587,7 +587,6 @@ body.dark #contact-form textarea {
         width: 100%;
     }
 }
-
 #musicButton {
     position: fixed;
     bottom: 20px;
@@ -599,4 +598,20 @@ body.dark #contact-form textarea {
     border: none;
     border-radius: 25px;
     cursor: pointer;
+}
+#studio-video {
+    text-align: center;
+    padding: 40px 20px;
+}
+#studio-video h2 {
+    color: #312E81;
+    margin-bottom: 15px;
+}
+#studio-video video {
+    display: block;
+    width: 70%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
 }
