@@ -48,7 +48,7 @@ const services = [
 const serviceList = document.getElementById("service-list");
 services.forEach(function(service) {
     serviceList.innerHTML += `
-        <article class="service-card">
+        <article class="service-card" data-aos="fade-up">
             <img src="${service.image}" alt="${service.name}">
             <h3>${service.name}</h3>
             <p>${service.description}</p>
@@ -130,4 +130,9 @@ themeToggle.addEventListener("click", function() {
     } else {
         themeToggle.textContent = "Dark Mode";
     }
+});
+// Initialize AOS animation library
+AOS.init({
+    duration: 1000,
+    once: true
 });
